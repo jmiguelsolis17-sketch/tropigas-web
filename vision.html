@@ -1,0 +1,285 @@
+<!-- ===================================================== -->
+<!--  ARCHIVO: vision-mision.html                          -->
+<!--  DESCRIPCIÓN: Página de visión y misión               -->
+<!--  EMPRESA: Tropigas Nicaragua                          -->
+<!-- ===================================================== -->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <!-- ===================================================== -->
+    <!-- CONFIGURACIÓN BÁSICA -->
+    <!-- ===================================================== -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===================================================== -->
+    <!-- TÍTULO DE LA PÁGINA -->
+    <!-- ===================================================== -->
+
+    <title>Visión y Misión - Tropigas Nicaragua</title>
+
+    <!-- ===================================================== -->
+    <!-- ESTILOS CSS -->
+    <!-- ===================================================== -->
+
+    <style>
+
+        /* ===================================================== */
+        /* ESTILOS GENERALES */
+        /* ===================================================== */
+
+        body{
+            margin:0;
+            font-family:Arial, Helvetica, sans-serif;
+            background:#f5f5f5;
+        }
+
+        /* ===================================================== */
+        /* ENCABEZADO */
+        /* ===================================================== */
+
+        header{
+            background:#d90000;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        /* ===================================================== */
+        /* CONTENEDOR PRINCIPAL */
+        /* ===================================================== */
+
+        .contenedor{
+
+            /* Ancho máximo */
+            max-width:1100px;
+
+            /* Centrar contenido */
+            margin:50px auto;
+
+            /* Espaciado interno */
+            padding:20px;
+
+            /* Flexbox */
+            display:flex;
+
+            /* Espacio entre cuadros */
+            gap:30px;
+
+            /* Responsive */
+            flex-wrap:wrap;
+
+            /* Centrar */
+            justify-content:center;
+        }
+
+        /* ===================================================== */
+        /* CUADROS BLANCOS */
+        /* ===================================================== */
+
+        .card{
+
+            /* Fondo blanco */
+            background:white;
+
+            /* Ancho */
+            width:450px;
+
+            /* Espaciado interno */
+            padding:30px;
+
+            /* Bordes suaves */
+            border-radius:15px;
+
+            /* Sombra */
+            box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+
+            /* Animación */
+            transition:0.3s;
+        }
+
+        /* ===================================================== */
+        /* EFECTO AL PASAR EL MOUSE */
+        /* ===================================================== */
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        /* ===================================================== */
+        /* TÍTULOS */
+        /* ===================================================== */
+
+        .card h2{
+            color:#d90000;
+            text-align:center;
+            margin-bottom:20px;
+        }
+
+        /* ===================================================== */
+        /* TEXTO */
+        /* ===================================================== */
+
+        .card p{
+            line-height:1.8;
+            text-align:justify;
+            color:#333;
+        }
+
+        /* ===================================================== */
+        /* CONTENEDOR DEL BOTÓN */
+        /* ===================================================== */
+
+        .boton-contenedor{
+            text-align:center;
+            margin-bottom:50px;
+        }
+
+        /* ===================================================== */
+        /* BOTÓN */
+        /* ===================================================== */
+
+        .btn{
+
+            display:inline-block;
+
+            padding:15px 30px;
+
+            background:#ffcc00;
+
+            color:black;
+
+            text-decoration:none;
+
+            font-weight:bold;
+
+            border-radius:10px;
+
+            transition:0.3s;
+        }
+
+        /* ===================================================== */
+        /* EFECTO HOVER BOTÓN */
+        /* ===================================================== */
+
+        .btn:hover{
+            background:white;
+            transform:scale(1.05);
+        }
+
+        /* ===================================================== */
+        /* PIE DE PÁGINA */
+        /* ===================================================== */
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        /* ===================================================== */
+        /* RESPONSIVE CELULARES */
+        /* ===================================================== */
+
+        @media(max-width:768px){
+
+            .card{
+                width:100%;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ===================================================== -->
+    <!-- ENCABEZADO -->
+    <!-- ===================================================== -->
+
+    <header>
+
+        <h1>Visión y Misión</h1>
+
+        <p>Tropigas Nicaragua</p>
+
+    </header>
+
+    <!-- ===================================================== -->
+    <!-- CONTENEDOR PRINCIPAL -->
+    <!-- ===================================================== -->
+
+    <div class="contenedor">
+
+        <!-- ===================================================== -->
+        <!-- CUADRO VISIÓN -->
+        <!-- ===================================================== -->
+
+        <div class="card">
+
+            <!-- TÍTULO -->
+            <h2>Visión</h2>
+
+            <!-- TEXTO -->
+            <p>
+                Ser la empresa líder en distribución y comercialización
+                de gas en Nicaragua, brindando un servicio confiable,
+                seguro y de calidad para satisfacer las necesidades
+                energéticas de nuestros clientes y contribuir al
+                desarrollo del país.
+            </p>
+
+        </div>
+
+        <!-- ===================================================== -->
+        <!-- CUADRO MISIÓN -->
+        <!-- ===================================================== -->
+
+        <div class="card">
+
+            <!-- TÍTULO -->
+            <h2>Misión</h2>
+
+            <!-- TEXTO -->
+            <p>
+                Ofrecer soluciones energéticas eficientes mediante la
+                distribución de gas con altos estándares de seguridad,
+                atención al cliente y compromiso social, garantizando
+                confianza y bienestar a las familias y negocios
+                nicaragüenses.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ===================================================== -->
+    <!-- BOTÓN HACIA EL MAPA -->
+    <!-- ===================================================== -->
+
+    <div class="boton-contenedor">
+
+        <!-- BOTÓN -->
+        <a href="mapa.html" class="btn">Ir al mapa</a>
+
+    </div>
+
+    <!-- ===================================================== -->
+    <!-- PIE DE PÁGINA -->
+    <!-- ===================================================== -->
+
+    <footer>
+
+        <p>© 2026 Tropigas Nicaragua - Todos los derechos reservados</p>
+
+    </footer>
+
+</body>
+
+</html>

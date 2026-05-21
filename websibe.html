@@ -1,0 +1,372 @@
+<!-- ===================================================== -->
+<!--  ARCHIVO: index.html                                  -->
+<!--  DESCRIPCIÓN: Página publicitaria de Tropigas         -->
+<!--  PAÍS: Nicaragua                                      -->
+<!-- ===================================================== -->
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <!-- ===================================================== -->
+    <!-- CONFIGURACIÓN BÁSICA DE LA PÁGINA -->
+    <!-- ===================================================== -->
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- TÍTULO DE LA PESTAÑA -->
+    <title>Tropigas Nicaragua</title>
+
+    <!-- ===================================================== -->
+    <!-- ESTILOS CSS -->
+    <!-- ===================================================== -->
+
+    <style>
+
+        /* ===================================================== */
+        /* ESTILOS GENERALES DEL BODY */
+        /* ===================================================== */
+
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background:#f5f5f5;
+        }
+
+        /* ===================================================== */
+        /* MENÚ SUPERIOR */
+        /* ===================================================== */
+
+        nav{
+            background:#d90000;
+            padding:15px;
+            position:fixed;
+            width:100%;
+            top:0;
+            z-index:1000;
+            text-align:center;
+            margin-bottom: 50px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#ffcc00;
+        }
+
+        /* ===================================================== */
+/* PORTADA PRINCIPAL */
+/* ===================================================== */
+
+.portada{
+
+    /* Altura completa */
+    min-height:100vh;
+
+   
+    /* Ajuste */
+    background-size:cover;
+    background-position:center;
+
+    /* Centrar contenido */
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    /* Separación interna */
+    padding-top:100px;
+    padding-bottom:40px;
+
+    /* Texto */
+    text-align:center;
+    color:white;
+}
+
+       /* ===================================================== */
+/* CAPA OSCURA SOBRE LA IMAGEN */
+/* ===================================================== */
+
+.overlay{
+    /* ===================================================== */
+/* ANIMACIÓN */
+/* ===================================================== */
+
+animation:subirFade 1.5s ease;
+    /* ===================================================== */
+/* ANIMACIÓN DE ENTRADA */
+/* LA PORTADA SUBE SUAVEMENTE AL CARGAR */
+/* ===================================================== */
+
+@keyframes subirFade{
+
+    /* Estado inicial */
+    from{
+
+        /* Empieza más abajo */
+        transform:translateY(80px);
+
+        /* Invisible */
+        opacity:0;
+    }
+
+    /* Estado final */
+    to{
+
+        /* Posición normal */
+        transform:translateY(0);
+
+        /* Visible */
+        opacity:1;
+    }
+}
+
+    /* Fondo oscuro transparente */
+    background:rgba(0,0,0,0.65);
+
+    /* Espaciado interno */
+    padding: 20px;
+
+    /* Bordes redondeados */
+    border-radius:20px;
+
+    /* Ancho adaptable */
+    width:80%;
+    max-width:700px;
+
+    /* ===================================================== */
+    /* SEPARACIÓN DEL MENÚ ROJO SUPERIOR */
+    /* ===================================================== */
+
+    margin-top:80px;
+
+    /* ===================================================== */
+    /* SOMBRA PROFESIONAL */
+    /* ===================================================== */
+
+    box-shadow:0px 10px 25px rgba(0,0,0,0.5);
+
+    /* ===================================================== */
+    /* EFECTO DE CRISTAL */
+    /* ===================================================== */
+
+    backdrop-filter:blur(3px);
+
+    /* ===================================================== */
+    /* BORDE SUAVE */
+    /* ===================================================== */
+
+    border:1px solid rgba(255,255,255,0.2);
+}
+
+        /* ===================================================== */
+        /* TÍTULOS */
+        /* ===================================================== */
+
+        .overlay h1{
+            font-size:60px;
+            margin-bottom:10px;
+        }
+
+        .overlay h2{
+            font-size:25px;
+            margin-bottom:20px;
+        }
+
+        .overlay p{
+            font-size:22px;
+        }
+
+        /* ===================================================== */
+        /* BOTONES */
+        /* ===================================================== */
+
+        .btn{
+            display:inline-block;
+            margin-top:20px;
+            padding:15px 25px;
+            background:#ffcc00;
+            color:black;
+            text-decoration:none;
+            border-radius:8px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:white;
+            transform:scale(1.05);
+        }
+
+        /* ===================================================== */
+        /* SECCIÓN DE INFORMACIÓN */
+        /* ===================================================== */
+
+        .info{
+            padding:80px 20px;
+            background:white;
+            text-align:center;
+        }
+
+        .info h2{
+            color:#d90000;
+            margin-bottom:30px;
+            font-size:40px;
+        }
+
+        /* ===================================================== */
+        /* TARJETAS */
+        /* ===================================================== */
+
+        .card{
+            background:#f0f0f0;
+            padding:20px;
+            margin:40px auto;
+            max-width:600px;
+            border-radius:20px;
+            box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+            transition:0.3s;
+            position: relative;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+        }
+
+        .card h3{
+            color:#d90000;
+        }
+
+        /* ===================================================== */
+        /* PIE DE PÁGINA */
+        /* ===================================================== */
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        /* ===================================================== */
+        /* RESPONSIVE PARA CELULARES */
+        /* ===================================================== */
+
+        @media(max-width:768px){
+
+            .overlay h1{
+                font-size:40px;
+            }
+
+            .overlay h2{
+                font-size:18px;
+            }
+
+            .overlay p{
+                font-size:18px;
+            }
+
+            .logo{
+                width:130px;
+                position: absolute;
+                top: -40px;
+                left: 30px;
+                width: 120px;
+            }
+
+            nav a{
+                display:block;
+                margin:10px 0;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ===================================================== -->
+    <!-- MENÚ -->
+    <!-- ===================================================== -->
+
+    <nav>
+
+        <!-- ENLACES -->
+         <a href="vision.html"></a>
+<a href="vision.html" class="btn">Visión y Misión</a>
+
+       <a href="contacto.html" class="btn">Contáctanos</a>
+       <!-- BOTÓN CONTACTO -->
+<!-- ESTE BOTÓN TE LLEVARÁ A contacto.html -->
+<!-- ===================================================== -->
+         <a href="mapa.html" class="btn">Ver ubicación en el mapa</a>
+          <!-- ===================================================== -->
+        <!-- BOTÓN HACIA EL MAPA -->
+        <!-- ===================================================== -->
+
+
+    </nav>
+
+    <!-- ===================================================== -->
+    <!-- PORTADA -->
+    <!-- ===================================================== -->
+
+    <section class="portada" id="inicio">
+        
+        
+        <!-- CAPA OSCURA -->
+        
+        <div class="overlay">
+        <img src="tropi.jfif" alt="Logo Tropigas" class="logo">
+           
+            <!-- ===================================================== -->
+            <!-- LOGO DE LA EMPRESA -->
+            <!-- ===================================================== -->
+
+            <!-- ===================================================== -->
+            <!-- TÍTULO PRINCIPAL -->
+            <!-- ===================================================== -->
+
+          
+            <h1>Tropigas De Nicaragua</h1>
+            <h2>Centro Express Arianna</h2>
+            <h3>CORINTO, CHINANDEGA, NICARAGUA</h3>
+
+            <!-- TEXTO PUBLICITARIO -->
+    <h4> <p>EL GAS DE LOS NICAS.</p></h4>
+
+            
+        
+
+        </div>
+
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- INFORMACIÓN -->
+    <!-- ===================================================== -->
+
+
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- PIE DE PÁGINA -->
+    <!-- ===================================================== -->
+
+    <footer>
+
+        <p>© 2026 Tropigas Nicaragua - Todos los derechos reservados</p>
+
+    </footer>
+
+</body>
+
+</html>
